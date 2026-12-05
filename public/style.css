@@ -54,6 +54,8 @@ body{
 .btn.gold:hover{background:var(--gold-deep)}
 .btn.ghost{border:2px solid rgba(255,255,255,.55);color:#fff}
 .btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.band .btn.ghost{color:var(--green-deep);border-color:rgba(31,74,46,.5)}
+.band .btn.ghost:hover{border-color:var(--gold-deep);color:var(--gold-deep)}
 .btn.slim{padding:9px 16px;font-size:.92rem;background:var(--green);color:#fff}
 .btn.slim:hover{background:var(--green-deep)}
 
