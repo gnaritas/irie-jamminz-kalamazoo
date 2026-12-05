@@ -68,6 +68,7 @@ body{
 .story.center{text-align:center;margin-left:auto;margin-right:auto}
 .sign{font-weight:800;color:var(--green);font-size:1.15rem}
 .fine{font-size:.88rem;color:var(--ink-soft)}
+.fine a,.story a{color:var(--green-deep)}
 .addr{font-weight:700;font-size:1.06rem}
 
 /* cards */
@@ -111,7 +112,7 @@ body{
 .menu-hl .cards{grid-template-columns:repeat(3,1fr)}
 
 /* footer */
-.foot{background:var(--green-deep);color:#e9e2cd;padding:34px 0 40px;margin-top:20px}
+.foot{background:var(--green-deep);color:#e9e2cd;padding:34px 0 40px;margin-top:0}
 .foot .wrap{text-align:center}
 .f-brand{font-weight:800;font-size:1.12rem;color:#fff;margin:0 0 10px}
 .f-nap{margin:0 0 6px;font-size:.98rem}
