@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://irie-jamminz-kalamazoo-demo.up.railway.app/sitemap.xml

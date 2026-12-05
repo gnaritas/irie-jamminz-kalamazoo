@@ -1,0 +1,134 @@
+/* Irie Jamminz Caribbean Kitchen & Market — Kalamazoo, MI
+   palette: deep jungle green, island gold, cream, warm charcoal */
+:root{
+  --green:#0b5d3f;
+  --green-deep:#08422e;
+  --green-soft:#0e6f4b;
+  --gold:#f2b705;
+  --gold-deep:#d99e00;
+  --cream:#fbf6e9;
+  --paper:#ffffff;
+  --ink:#22271f;
+  --ink-soft:#4a5244;
+  --red:#c8452c;
+  --line:#e6dfc9;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Avenir Next","Trebuchet MS","Segoe UI",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.55;
+  font-size:17px;
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:#222;padding:10px 16px;z-index:99;font-weight:700;text-decoration:none;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* header */
+.head{background:var(--green-deep);color:#fff;position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.head-in{display:flex;align-items:center;gap:18px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:1.25rem;letter-spacing:.02em}
+.brand .mark{flex:none}
+.nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.nav a{color:#f3eddc;text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600;font-size:.98rem}
+.nav a:hover{background:rgba(255,255,255,.12)}
+.nav a[aria-current="page"]{color:var(--gold)}
+.call{background:var(--gold);color:#241d02;text-decoration:none;font-weight:800;padding:9px 14px;border-radius:999px;white-space:nowrap}
+.call:hover{background:var(--gold-deep)}
+
+/* hero */
+.hero{background:linear-gradient(150deg,var(--green-deep) 0%,var(--green) 55%,var(--green-soft) 100%);color:#fdf8e9;padding:72px 0 64px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -60px -140px auto;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(242,183,5,.35),transparent 65%)}
+.kicker{color:var(--gold);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;margin:0 0 14px}
+.hero h1{font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.12;margin:0 0 18px;max-width:18ch}
+.hero .sub{max-width:56ch;font-size:1.08rem;color:#f0e9d2;margin:0 0 26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:0}
+
+/* buttons */
+.btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:999px;padding:12px 22px;font-size:1rem}
+.btn.gold{background:var(--gold);color:#241d02}
+.btn.gold:hover{background:var(--gold-deep)}
+.btn.ghost{border:2px solid rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn.slim{padding:9px 16px;font-size:.92rem;background:var(--green);color:#fff}
+.btn.slim:hover{background:var(--green-deep)}
+
+/* bands */
+.band{padding:56px 0}
+.band.alt{background:var(--cream)}
+.band h2{font-size:1.7rem;margin:0 0 14px;color:var(--green-deep)}
+.lead{color:var(--ink-soft);max-width:62ch}
+.two{display:grid;grid-template-columns:1.25fr .9fr;gap:36px;align-items:start}
+.story{max-width:70ch}
+.story p{margin:0 0 16px}
+.story.center{text-align:center;margin-left:auto;margin-right:auto}
+.sign{font-weight:800;color:var(--green);font-size:1.15rem}
+.fine{font-size:.88rem;color:var(--ink-soft)}
+.addr{font-weight:700;font-size:1.06rem}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 20px 16px;box-shadow:0 3px 14px rgba(20,30,20,.06)}
+.band.alt .card{background:#fff}
+.card h2,.card h3{margin:0 0 8px;font-size:1.12rem;color:var(--green-deep)}
+.card p{margin:0;color:var(--ink-soft);font-size:.98rem}
+.facts ul{margin:10px 0 14px;padding-left:20px}
+.facts li{margin-bottom:8px;font-size:.98rem}
+
+/* page head */
+.page-head{background:linear-gradient(160deg,var(--green-deep),var(--green));color:#fdf8e9;padding:44px 0}
+.page-head h1{margin:6px 0 10px;font-size:clamp(1.7rem,3.6vw,2.5rem)}
+.page-head .sub{max-width:64ch;color:#efe8d3;margin:0}
+.crumbs{margin:0;font-size:.9rem;color:#d9cfa9}
+.crumbs a{color:var(--gold);text-decoration:none}
+
+/* hours table */
+.hours{border-collapse:collapse;margin:14px 0 8px;width:100%;max-width:420px}
+.hours th,.hours td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line)}
+.hours th{color:var(--green-deep);font-weight:700;width:45%}
+.hours tr td{color:var(--ink-soft)}
+
+/* map */
+.map-card{border-radius:16px;overflow:hidden;box-shadow:0 4px 18px rgba(20,30,20,.15);background:var(--cream)}
+.map-card iframe{display:block}
+
+/* forms */
+.cform{display:grid;gap:14px;max-width:520px}
+.cform label{font-weight:700;color:var(--green-deep);font-size:.95rem}
+.cform .opt{font-weight:400;color:var(--ink-soft)}
+.cform input,.cform textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;border:1.5px solid #cfc7ab;border-radius:10px;font:inherit;background:#fffdf6}
+.cform input:focus,.cform textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.cform button{justify-self:start;cursor:pointer;border:0}
+
+/* cta band */
+.cta-band{text-align:center;max-width:640px}
+.cta-band h2{margin-bottom:8px}
+.cta-band p{color:var(--ink-soft)}
+.menu-hl .cards{grid-template-columns:repeat(3,1fr)}
+
+/* footer */
+.foot{background:var(--green-deep);color:#e9e2cd;padding:34px 0 40px;margin-top:20px}
+.foot .wrap{text-align:center}
+.f-brand{font-weight:800;font-size:1.12rem;color:#fff;margin:0 0 10px}
+.f-nap{margin:0 0 6px;font-size:.98rem}
+.f-nap a{color:var(--gold);text-decoration:none}
+.f-hours{margin:0 0 6px;font-size:.92rem;color:#cfc7ab}
+.f-note{margin:0;font-size:.86rem;color:#b7ae90}
+
+@media (max-width:900px){
+  .two{grid-template-columns:1fr}
+  .cards,.menu-hl .cards{grid-template-columns:repeat(2,1fr)}
+  .nav{margin-left:0;order:3;width:100%}
+  .head-in{gap:10px}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .cards,.menu-hl .cards{grid-template-columns:1fr}
+  .hero{padding:52px 0 46px}
+  .band{padding:42px 0}
+  .call{padding:8px 12px;font-size:.92rem}
+}
